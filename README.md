@@ -1,5 +1,4 @@
 
-```markdown
 # Flutter Calculator App
 
 A simple, responsive calculator application built with Flutter and Dart using Material 3 (`StatefulWidget` and `setState()`), organized with a clean folder structure and unit/widget tests.
