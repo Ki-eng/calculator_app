@@ -90,22 +90,3 @@ flutter test
 ```
 
 
-6. **Analyze code for lints and static issues**
-```bash
-flutter analyze
-
-```
-
-
-
-```
-
-<ElicitationsGroup message="What would you like to do next for your GitHub repository?">
-  <Elicitation label="Add a .gitignore for Flutter projects" query="Provide a clean Flutter .gitignore file for this GitHub repository."/>
-  <Elicitation label="Add a GitHub Actions CI workflow for tests" query="Create a GitHub Actions workflow that runs flutter analyze and flutter test on pushes and pull requests."/>
-  <Elicitation label="Write a concise project summary for submission" query="Write a short project submission summary covering architecture, features, and testing for this calculator app."/>
-</ElicitationsGroup>
-
-<FollowUp label="Want me to tailor the README with screenshots or a specific package name?" query="Update the README with a specific package name, build instructions, or screenshot section."/>
-
-```
